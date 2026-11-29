@@ -34,7 +34,7 @@ I build the data pipelines that business teams rely on every morning, and I make
 - **Bike Events ETL on Databricks**: a medallion pipeline (bronze → silver → gold) that turns raw event data into analytics-ready tables.
 - **Document Intelligence Assistant**: a private, local-LLM app (FastAPI, React, Pydantic, Ollama) for document Q&A, structured JSON extraction and resume-to-job matching. No data leaves the machine.
 - **Whisper fine-tuning**: fine-tuned a speech model and brought the English word error rate down from 26.9% to 8.5%.
-- **[Agentic AI notebooks](https://github.com/arish428/agentic-AI-projects)**: Azure OpenAI function calling and the Assistants API over SQL databases.
+- **[Agentic AI course notebooks](https://github.com/arish428/agentic-AI-projects)**: LLM agents over SQL databases with LangChain, Azure OpenAI function calling and the Assistants API.
 
 ## Certifications
 
