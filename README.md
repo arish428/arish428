@@ -29,6 +29,7 @@ I build the data pipelines that business teams rely on every morning, and I make
 
 ## Featured projects
 
+- **[E-commerce medallion pipeline](https://github.com/arish428/ecommerce-medallion-pipeline)**: PySpark bronze → silver → gold pipeline with a data-quality rule engine and quarantine table, a star schema and daily sales mart, an Airflow DAG, pytest tests and GitHub Actions CI.
 - **[Airflow orchestration: S3 → Snowflake + Power BI refresh QA](https://github.com/arish428/ETL_Migration-from-S3-bucket-to-snowflake)**: Airflow DAGs load data from Amazon S3 into Snowflake (external stage + `COPY INTO`), trigger Power BI semantic-model refreshes through the REST API, log every refresh to MySQL and run post-refresh data validation. Includes a Streamlit monitoring app.
 - **Bike Events ETL on Databricks**: a medallion pipeline (bronze → silver → gold) that turns raw event data into analytics-ready tables.
 - **Document Intelligence Assistant**: a private, local-LLM app (FastAPI, React, Pydantic, Ollama) for document Q&A, structured JSON extraction and resume-to-job matching. No data leaves the machine.
